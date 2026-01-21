@@ -1,15 +1,20 @@
 "use client";
 import React, { useState } from 'react';
-import { Phone, MapPin, Wrench, Monitor, Smartphone, Cpu, Menu, X, Clock, MessageCircle, CheckCircle, User } from 'lucide-react';
+import { Phone, MapPin, Wrench, Monitor, Smartphone, Cpu, Menu, X, Clock, MessageCircle, CheckCircle, User, Code } from 'lucide-react';
 
 export default function Home() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Contact Details (Updated from Banner)
+  // Contact Details
   const phoneNumber1 = "923044225126"; 
   const phoneNumber2 = "923124225126";
   const displayPhone1 = "0304-4225126";
   const displayPhone2 = "0312-4225126";
+  
+  // Developer Details
+  const devName = "M. Mubashar Ameen";
+  const devPhone = "0329-7766036";
+  const devWhatsapp = "923297766036";
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -106,7 +111,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* --- SHOP BANNER SECTION (New) --- */}
+      {/* --- SHOP BANNER SECTION --- */}
       <section className="py-12 bg-gray-100">
         <div className="container mx-auto px-4">
             <div className="text-center mb-6">
@@ -115,7 +120,6 @@ export default function Home() {
             <div className="flex justify-center">
                 {/* Banner Image Container */}
                 <div className="relative rounded-xl overflow-hidden shadow-2xl border-4 border-blue-800 max-w-4xl w-full">
-                    {/* Make sure to save the image as 'banner.jpg' in public folder */}
                     <img 
                         src="/don.jpeg" 
                         alt="Qadri Computer Banner" 
@@ -181,7 +185,6 @@ export default function Home() {
 
       {/* --- CUSTOM PC HIGHLIGHT --- */}
       <section id="pc-build" className="py-16 bg-blue-900 text-white relative overflow-hidden">
-        {/* Decorative Circles */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-800 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-800 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
 
@@ -285,12 +288,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* --- FOOTER --- */}
-      <footer className="bg-gray-900 text-gray-400 py-8 text-center border-t border-gray-800">
+      {/* --- FOOTER (WITH DEVELOPER CREDIT) --- */}
+      <footer className="bg-gray-900 text-gray-400 py-10 text-center border-t border-gray-800">
         <div className="container mx-auto px-4">
-          <p className="mb-2 text-xl font-bold text-white">Qadri Computer & Mobile Center</p>
-          <p className="text-sm">Mustafabad (Lelyani), Kasur</p>
-          <p className="mt-4 text-xs text-gray-500">&copy; 2024 All Rights Reserved.</p>
+          
+          {/* Shop Copyright */}
+          <div className="mb-8">
+            <p className="mb-2 text-xl font-bold text-white tracking-wide">Qadri Computer & Mobile Center</p>
+            <p className="text-sm text-gray-500">Mustafabad (Lelyani), Kasur</p>
+            <p className="mt-2 text-xs text-gray-600">&copy; 2024 All Rights Reserved.</p>
+          </div>
+
+          {/* DEVELOPER CREDIT AREA */}
+          <div className="border-t border-gray-800 pt-6 mt-6 max-w-md mx-auto">
+            <p className="text-xs font-medium uppercase tracking-widest text-gray-600 mb-3 flex items-center justify-center gap-2">
+              <Code size={14} /> Website Developed By
+            </p>
+            
+            <div className="inline-block bg-gray-800 rounded-xl px-6 py-4 border border-gray-700 hover:border-blue-600 transition duration-300 group">
+              <p className="text-lg font-bold text-blue-400 group-hover:text-blue-300 transition">
+                {devName}
+              </p>
+              <a href={`https://wa.me/${devWhatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 mt-2 text-sm text-green-500 hover:text-green-400 font-medium transition">
+                <span className="bg-green-900/20 p-1.5 rounded-full"><Phone size={14}/></span>
+                {devPhone}
+              </a>
+            </div>
+          </div>
+
         </div>
       </footer>
 

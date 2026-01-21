@@ -5,8 +5,8 @@ import { Phone, MapPin, Wrench, Monitor, Smartphone, Cpu, Menu, X, Clock, Messag
 export default function Home() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Phone number variable
-  const phoneNumber = "923044225126"; // For WhatsApp Link
+  // Contact Details
+  const phoneNumber = "923044225126"; // WhatsApp Format
   const displayPhone = "0304-4225126";
 
   const scrollToSection = (id) => {
@@ -23,11 +23,11 @@ export default function Home() {
       {/* --- NAVBAR --- */}
       <nav className="fixed w-full bg-white/95 backdrop-blur-sm shadow-md z-50">
         <div className="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
-          {/* Logo Area */}
+          {/* Logo Area - NAME CHANGED */}
           <div className="flex items-center gap-2">
             <Cpu className="text-blue-600 h-8 w-8" />
-            <h1 className="text-xl md:text-2xl font-bold text-gray-900 tracking-tight">
-              Lelyani <span className="text-blue-600">Tech Center</span>
+            <h1 className="text-2xl font-bold text-gray-900 tracking-tight">
+              Qadri <span className="text-blue-600">Pc</span>
             </h1>
           </div>
           
@@ -68,9 +68,9 @@ export default function Home() {
         )}
       </nav>
 
-      {/* --- HERO SECTION (Mobile Responsive) --- */}
+      {/* --- HERO SECTION --- */}
       <section id="home" className="relative pt-24 pb-12 md:pt-32 md:pb-24 overflow-hidden">
-        {/* Background Image with Overlay */}
+        {/* Background Image - New Reliable Link */}
         <div className="absolute inset-0 z-0">
           <img 
             src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&q=80&w=1920" 
@@ -111,12 +111,13 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Service 1 */}
+            
+            {/* Service 1: Buy & Sell - NEW IMAGE */}
             <div className="group bg-gray-50 rounded-2xl p-6 hover:bg-white hover:shadow-xl transition border border-gray-100">
-              <div className="h-48 overflow-hidden rounded-xl mb-6">
+              <div className="h-48 overflow-hidden rounded-xl mb-6 bg-gray-200">
                 <img 
-                  src="https://images.unsplash.com/photo-1531297461136-82lw9z21z9n5?auto=format&fit=crop&q=80&w=800" 
-                  alt="Laptop Sale" 
+                  src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=800" 
+                  alt="Laptop Collection" 
                   className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
                 />
               </div>
@@ -124,12 +125,12 @@ export default function Home() {
               <p className="text-gray-600">New aur Used Laptops, Computers aur Mobiles ki khareed-o-farokht munasib daam par.</p>
             </div>
 
-            {/* Service 2 */}
+            {/* Service 2: Repairing - NEW IMAGE */}
             <div className="group bg-gray-50 rounded-2xl p-6 hover:bg-white hover:shadow-xl transition border border-gray-100">
-              <div className="h-48 overflow-hidden rounded-xl mb-6">
+              <div className="h-48 overflow-hidden rounded-xl mb-6 bg-gray-200">
                 <img 
-                  src="https://images.unsplash.com/photo-1581092921461-eab62e97a782?auto=format&fit=crop&q=80&w=800" 
-                  alt="Repairing" 
+                  src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&q=80&w=800" 
+                  alt="Repairing Lab" 
                   className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
                 />
               </div>
@@ -137,12 +138,12 @@ export default function Home() {
               <p className="text-gray-600">Laptop dead hai ya Mobile ki screen toot gayi? Hum har kisam ki hardware repairing karte hain.</p>
             </div>
 
-            {/* Service 3 */}
+            {/* Service 3: Custom PC - NEW IMAGE */}
             <div className="group bg-gray-50 rounded-2xl p-6 hover:bg-white hover:shadow-xl transition border border-gray-100">
-              <div className="h-48 overflow-hidden rounded-xl mb-6">
+              <div className="h-48 overflow-hidden rounded-xl mb-6 bg-gray-200">
                 <img 
                   src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800" 
-                  alt="Custom PC" 
+                  alt="Custom PC Build" 
                   className="w-full h-full object-cover group-hover:scale-110 transition duration-500"
                 />
               </div>
@@ -232,15 +233,15 @@ export default function Home() {
 
             {/* Map Placeholder / Visual */}
             <div className="bg-white p-2 rounded-2xl shadow-lg h-full min-h-[300px] relative overflow-hidden group">
-              {/* Using an image to represent map to keep it simple, or you can embed Google Maps iframe here */}
+              {/* Map Image */}
               <img 
                 src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800" 
-                alt="Location Map Representation" 
+                alt="Location Map" 
                 className="w-full h-full object-cover rounded-xl opacity-80 group-hover:scale-105 transition duration-700"
               />
               <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 rounded-xl">
                  <MapPin className="text-red-500 h-16 w-16 animate-bounce" />
-                 <p className="text-white font-bold text-xl mt-2">Visit Our Shop</p>
+                 <p className="text-white font-bold text-xl mt-2">Visit Qadri Pc</p>
                  <a 
                    href="https://maps.google.com" 
                    target="_blank" 
@@ -258,7 +259,7 @@ export default function Home() {
       {/* --- FOOTER --- */}
       <footer className="bg-gray-900 text-gray-400 py-8 text-center border-t border-gray-800">
         <div className="container mx-auto px-4">
-          <p className="mb-2 text-lg font-semibold text-white">Tech Center Lelyani</p>
+          <p className="mb-2 text-lg font-semibold text-white">Qadri Pc - Tech Solutions</p>
           <p>&copy; 2024 All Rights Reserved.</p>
           <p className="text-sm mt-4">Deals in: Laptops, Mobiles, Accessories & Repairing</p>
         </div>
